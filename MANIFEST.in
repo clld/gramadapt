@@ -1,2 +1,0 @@
-graft gramadapt
-global-exclude *.py[co]
